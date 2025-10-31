@@ -1,0 +1,5 @@
+{
+  "name": "PDF Study Agent",
+  "description": "Upload up to 5 PDF documents and ask questions. The AI agent will assist you by answering based on the content of your files.",
+  "requestFramePermissions": []
+}
